@@ -1,6 +1,6 @@
 <img src="./assets/koi.svg" width="100%" alt="Two ASCII koi circling a pond. Hridya Agrawal, London. I build tools for problems I run into: a shell that understands English, a GPU video renderer, a Mac launcher, and games that end up in an arcade.">
 
-<p align="center"><a href="https://www.hridya.tech">hridya.tech</a> &nbsp;·&nbsp; <a href="https://x.com/AgrawalHridaya">x</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/hridya-agrawal-067236317/">linkedin</a></p>
+<p align="center"><a href="https://www.hridya.tech">hridya.tech</a> &nbsp;·&nbsp; <a href="https://x.com/hridyaagrawal">x</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/hridya-agrawal-067236317/">linkedin</a></p>
 
 ### things i made
 
